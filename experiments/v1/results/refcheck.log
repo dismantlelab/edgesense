@@ -1,0 +1,8 @@
+271002624 {'input_ids': [2, 13271, 1], 'attention_mask': [1, 1, 1]}
+STS,queries,documents 1379 300 5183
+sts 2758 1481.240064
+q 300 1481.240064
+d 5183 1481.829888
+reference64 768 {'sts_spearman': 0.87493, 'ndcg10': 0.73857, 'recall10': 0.84633, 'mrr10': 0.71123, 'sts_filtered': 0.87457}
+reference64 192 {'sts_spearman': 0.87284, 'ndcg10': 0.69917, 'recall10': 0.81233, 'mrr10': 0.6705, 'sts_filtered': 0.87247}
+reference64 128 {'sts_spearman': 0.86897, 'ndcg10': 0.65603, 'recall10': 0.76678, 'mrr10': 0.62678, 'sts_filtered': 0.86859}

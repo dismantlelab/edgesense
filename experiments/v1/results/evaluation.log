@@ -1,0 +1,22 @@
+exported qa 4817427 735846
+STS,queries,documents 1379 300 5183
+fp32 192 {'sts_spearman': 0.7779, 'ndcg10': 0.33807, 'recall10': 0.44883, 'mrr10': 0.31186, 'sts_filtered': 0.77729}
+fp32 128 {'sts_spearman': 0.77449, 'ndcg10': 0.33072, 'recall10': 0.44983, 'mrr10': 0.30243, 'sts_filtered': 0.7739}
+fp32 64 {'sts_spearman': 0.75511, 'ndcg10': 0.26043, 'recall10': 0.34639, 'mrr10': 0.24145, 'sts_filtered': 0.75458}
+STS,queries,documents 1379 300 5183
+int8 192 {'sts_spearman': 0.77777, 'ndcg10': 0.33885, 'recall10': 0.45217, 'mrr10': 0.31198, 'sts_filtered': 0.77716}
+int8 128 {'sts_spearman': 0.77449, 'ndcg10': 0.32985, 'recall10': 0.44817, 'mrr10': 0.30176, 'sts_filtered': 0.77391}
+int8 64 {'sts_spearman': 0.75502, 'ndcg10': 0.2586, 'recall10': 0.34306, 'mrr10': 0.23992, 'sts_filtered': 0.75448}
+parity 0.99997556 0.9999494
+dense512 {'ndcg10': 0.46346, 'recall10': 0.61244, 'mrr10': 0.42479}
+bm25 {'ndcg10': 0.68743, 'recall10': 0.8245, 'mrr10': 0.65133}
+hybrid512 {'ndcg10': 0.69526, 'recall10': 0.82628, 'mrr10': 0.65955}
+{'mean_cosine': 0.9999755620956421, 'min_cosine': 0.9999493956565857, 'dense512': {'ndcg10': 0.46346, 'recall10': 0.61244, 'mrr10': 0.42479}, 'bm25': {'ndcg10': 0.68743, 'recall10': 0.8245, 'mrr10': 0.65133}, 'hybrid512': {'ndcg10': 0.69526, 'recall10': 0.82628, 'mrr10': 0.65955}, 'cpu_single_text': {'p50_ms': 0.292133, 'p95_ms': 0.42330084999999995}, 'median_input_tokens': 19.0, 'graph_tokens': 64, 'cpu_graph': {'p50_ms': 0.049892, 'p95_ms': 0.06639684999999998}}
+edge/edge128.onnx 3244563 max error 8.940697e-08
+edge/edge64.onnx 1671694 max error 8.940697e-08
+0.442  A physician treats patients in the hospital.
+-0.045  The train departs from the station.
+-0.065  A kitten sleeps on a sofa.
+1.497  A low battery can cause unexpected shutdowns.
+0.700  Swipe up to close the app.
+0.087  An update fixes a camera bug.

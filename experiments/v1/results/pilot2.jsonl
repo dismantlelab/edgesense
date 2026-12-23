@@ -1,0 +1,4 @@
+{"run": "pilot2", "step": 0, "seconds": 0.7, "loss": null, "sts_dev": [0.58326, 0.5842, 0.56194], "peak_mb": 580}
+{"run": "pilot2", "step": 250, "seconds": 9.6, "loss": 2.0517, "sts_dev": [0.76735, 0.76364, 0.75651], "peak_mb": 809}
+{"run": "pilot2", "step": 500, "seconds": 17.2, "loss": 1.3431, "sts_dev": [0.78539, 0.78485, 0.77846], "peak_mb": 809}
+{"run": "pilot2", "step": 750, "seconds": 25.7, "loss": 1.0835, "sts_dev": [0.78796, 0.786, 0.77898], "peak_mb": 809}

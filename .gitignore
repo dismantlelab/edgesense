@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EdgeSense local runs, external weights and reconstructed models
+/runs/
+/models/
+**/replay.*/
+**/repro.*/
+**/mx/
+**/e5/
+**/ref/
+**/cache/
+**/data/
+*.download
+*.parquet
+*.npy
+*.safetensors
+!src/edgesense/weights/*.safetensors
+!experiments/v1/results/*.log
+!experiments/v2/measurements/*.log
+!benchmarks/v3/*.log
+.env*
+*.pem
+*.key
+/src/edgesense/weights/selected.safetensors

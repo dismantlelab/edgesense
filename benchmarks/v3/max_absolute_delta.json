@@ -1,0 +1,13 @@
+{
+  "scores3.json": 0,
+  "ci3.json": 0.0,
+  "hybrid3.json": 0.0,
+  "retrieval.json": 0,
+  "sts.json": 0,
+  "solo_retrieval.json": 0,
+  "solo_sts.json": 0,
+  "retrieval.safetensors": 0.0,
+  "sts.safetensors": 0.0,
+  "solo_retrieval.safetensors": 0.0,
+  "solo_sts.safetensors": 0.0
+}

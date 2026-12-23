@@ -1,0 +1,33 @@
+{
+  "agnews": {
+    "sts": [],
+    "nq": []
+  },
+  "all-nli": {
+    "sts": [
+      576,
+      619
+    ],
+    "nq": []
+  },
+  "gooaq": {
+    "sts": [],
+    "nq": []
+  },
+  "natural-questions": {
+    "sts": [],
+    "nq": []
+  },
+  "quora-duplicates": {
+    "sts": [],
+    "nq": []
+  },
+  "simple-wiki": {
+    "sts": [],
+    "nq": []
+  },
+  "stackexchange-duplicates": {
+    "sts": [],
+    "nq": []
+  }
+}

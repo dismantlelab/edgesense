@@ -1,0 +1,13 @@
+{"run": "qa", "step": 0, "seconds": 0.2, "loss": null, "sts_dev": [0.82634, 0.82564, 0.81528], "peak_mb": 901}
+{"run": "qa", "step": 250, "seconds": 2.3, "loss": 0.7043, "sts_dev": [0.82498, 0.82448, 0.81341], "peak_mb": 1017}
+{"run": "qa", "step": 500, "seconds": 4.5, "loss": 0.5965, "sts_dev": [0.82578, 0.82546, 0.81296], "peak_mb": 1017}
+{"run": "qa", "step": 750, "seconds": 6.5, "loss": 0.5955, "sts_dev": [0.82689, 0.82592, 0.81328], "peak_mb": 1017}
+{"run": "qa", "step": 1000, "seconds": 9.2, "loss": 0.5438, "sts_dev": [0.82735, 0.82593, 0.81244], "peak_mb": 1017}
+{"run": "qa", "step": 1250, "seconds": 12.1, "loss": 0.5636, "sts_dev": [0.82812, 0.82654, 0.81226], "peak_mb": 1017}
+{"run": "qa", "step": 1500, "seconds": 14.0, "loss": 0.5193, "sts_dev": [0.82778, 0.82611, 0.81225], "peak_mb": 1017}
+{"run": "qa", "step": 1750, "seconds": 15.7, "loss": 0.508, "sts_dev": [0.82783, 0.82578, 0.81224], "peak_mb": 1017}
+{"run": "qa", "step": 2000, "seconds": 17.5, "loss": 0.5049, "sts_dev": [0.8282, 0.82641, 0.81188], "peak_mb": 1017}
+{"run": "qa", "step": 2250, "seconds": 19.4, "loss": 0.5049, "sts_dev": [0.82897, 0.82697, 0.8126], "peak_mb": 1017}
+{"run": "qa", "step": 2500, "seconds": 21.7, "loss": 0.5257, "sts_dev": [0.82904, 0.82712, 0.81242], "peak_mb": 1017}
+{"run": "qa", "step": 2750, "seconds": 23.5, "loss": 0.5002, "sts_dev": [0.82936, 0.82739, 0.81268], "peak_mb": 1017}
+{"run": "qa", "step": 3000, "seconds": 25.3, "loss": 0.499, "sts_dev": [0.82942, 0.82754, 0.8128], "peak_mb": 1017}

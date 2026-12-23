@@ -1,0 +1,12 @@
+solo similarity (8, 128) minimum cosine 0.9999998807907104
+solo queries (8, 128) minimum cosine 1.0
+solo documents (8, 128) minimum cosine 0.9999998807907104
+solo demo scores [0.3012562  0.44139865 0.04836476]
+equal similarity (8, 2048) minimum cosine 0.9999994112598948
+equal queries (8, 2048) minimum cosine 0.9999996820734591
+equal documents (8, 2048) minimum cosine 0.9999999111018756
+equal demo scores [0.61686945 0.7780229  0.5215993 ]
+v3 similarity (8, 2176) minimum cosine 0.9999991655349731
+v3 queries (8, 2176) minimum cosine 0.999999463558197
+v3 documents (8, 2176) minimum cosine 0.9999998807907104
+v3 demo scores [0.2442298  0.53937614 0.02795142]

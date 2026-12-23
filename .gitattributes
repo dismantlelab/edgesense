@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.safetensors binary
+*.safetensors.part* binary
+*.onnx binary
+*.npz binary
+*.pdf binary

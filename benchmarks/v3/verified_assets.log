@@ -1,0 +1,16 @@
+e5/model.safetensors: OK
+mx/model.safetensors: OK
+ref/model.safetensors: OK
+ststrain: OK
+sickr.jsonl.gz: OK
+biosses.jsonl.gz: OK
+triples.parquet: OK
+data/corpus.jsonl: OK
+data/queries.jsonl: OK
+data/test.tsv: OK
+data/stsvalidation: OK
+data/ststest: OK
+data/natural-questions: OK
+nf/corpus.jsonl: OK
+nf/queries.jsonl: OK
+nf/test.tsv: OK

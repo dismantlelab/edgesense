@@ -1,0 +1,4 @@
+scifact 64 {'ndcg10': 0.33192, 'recall10': 0.45644, 'mrr10': 0.30107, 'mean_score_ms': 0.7006778300001315, 'vector_bytes': 663424}
+scifact 512 {'ndcg10': 0.45889, 'recall10': 0.58878, 'mrr10': 0.42626, 'mean_score_ms': 0.5101991233338291, 'vector_bytes': 663424}
+nfcorpus 64 {'ndcg10': 0.23050646168952035, 'recall10': 0.1011838914406684, 'mean_score_ms': 0.4554018421057502, 'vector_bytes': 465024}
+nfcorpus 512 {'ndcg10': 0.22260868827614602, 'recall10': 0.09933130510270849, 'mean_score_ms': 0.30893523529215283, 'vector_bytes': 465024}

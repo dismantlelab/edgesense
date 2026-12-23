@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgesense"
+version = "3.0.0"
+description = "EdgeText sentence embeddings and document retrieval"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+  "numpy>=1.26",
+  "safetensors>=0.4",
+  "tokenizers==0.23.3",
+  "torch>=2.4",
+  "requests>=2.32",
+]
+
+[project.optional-dependencies]
+full = ["transformers==5.24.1"]
+research = ["transformers==5.24.1", "pyarrow>=17", "scipy>=1.12"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+edgesense = ["assets.sha256"]
+"edgesense.weights" = ["*.json", "*.part??", "retrieval.safetensors", "sts.safetensors", "solo_*.safetensors"]
